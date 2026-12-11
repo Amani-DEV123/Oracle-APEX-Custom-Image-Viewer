@@ -132,3 +132,10 @@ Add the `clickable-image` class to any image displayed on the page.
 ```
 
 The same viewer can be used with multiple images without creating a separate modal for each one.
+
+---
+## Demo
+
+![Demo 1](ImageEdite_v2.gif)
+
+---
